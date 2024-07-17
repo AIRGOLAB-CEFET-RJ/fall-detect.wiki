@@ -5,7 +5,8 @@ In the work "A NEURAL NETWORK-BASED ALGORITHM TO DETECT FALLS OF COMBAT SOLDIERS
    ###  Structuring the repository
     *  Clone this repository.
     *  Download the dataset and extract it into the main directory of the repository.
-    * Install the necessary libraries using the command in the main directory of the repository: 
+    * Install the necessary libraries using the command below in the main directory of the repository.
+ 
     pip install -r requirements.txt.
 
 ###     Create the data files to train the neural network
