@@ -1,5 +1,6 @@
-In the paper "Automatic Fall Detection in Combat Soldiers: A Machine Learning Based Approach" the author promoted the data collection of soldiers performing three types of activities: daily activities, military activities involving handling a rifle, and falling activities. You can find the dataset at: [www](http://www/)....
-Instructions to Replicate the Experiments
+In the paper "Automatic Fall Detection in Combat Soldiers: A Machine Learning Based Approach" the author promoted the data collection of soldiers performing three types of activities: daily activities, military activities involving handling a rifle, and falling activities. You can find the dataset at: https://zenodo.org/records/12760391.
+
+**Instructions to Replicate the Experiments**
 
 **1. Structuring the Repository**
 
@@ -8,7 +9,7 @@ Instructions to Replicate the Experiments
 
 1.2. Download the dataset and extract it into the main directory of the repository.
 
-1.3. Install the necessary libraries using the command in the main directory of the repository: pip install -r requirements.txt
+1.3. Install the necessary libraries using the command in the main directory of the repository: {{{pip install -r requirements.txt}}}
 
 **2. Create the Data Files to Train the Neural Network**
 
@@ -43,10 +44,6 @@ To better understand the training of the neural networks, here is a brief explan
      * The acronyms of the neural networks for each scenario are accompanied by a "T" for the time domain or an "F" for the frequency domain. For example: Sc.1-CNN1D-acc-T for the CNN1D network trained with the linear acceleration data of scenario 1 in the time domain and Sc.1-CNN1D-acc-F for the same network trained in the frequency domain.
 
 3.2. Labels:
-
-    * multiple_class_label_1: Represents the approach where each activity, whether performed with or without a rifle, receives a distinct label. With the exception of activities FALL_5 and FALL_6, which receive a single label and are considered only as lateral falls regardless of the fall position. The same applies to FALL_5_with_rifle and FALL_6_with_rifle.
-
-    * multiple_class_label_2: Represents the approach in which each activity performed, regardless of whether a rifle was used or not, receives a label according to the activity. For example, activity ADL_1 receives the label 0 and encompasses standing activities recorded with and without the use of a rifle. The exception is activities FALL_5 and FALL_6, which receive a single label and are considered only as a lateral fall, regardless of the fall position.
 
     * binary_class_label_1: Is the approach where all activities of daily living and military operations receive label 1 and falls receive label  However, activities 0M6 to OM8 relating to the transition to the prone firing position are considered as falling activities.
 
