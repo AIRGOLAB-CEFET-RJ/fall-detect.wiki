@@ -4,7 +4,7 @@ In the work "A NEURAL NETWORK-BASED ALGORITHM TO DETECT FALLS OF COMBAT SOLDIERS
 
    ###  Structuring the repository
 
-    *  Clone this repository.
+    ##   Clone this repository.
 
     *  Download the dataset and extract it into the main directory of the repository.
 
