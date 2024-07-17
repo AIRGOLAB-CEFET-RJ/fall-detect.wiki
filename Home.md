@@ -10,7 +10,7 @@ In the work "A NEURAL NETWORK-BASED ALGORITHM TO DETECT FALLS OF COMBAT SOLDIERS
 
     * Install the necessary libraries using the command below in the main directory of the repository.
  
-    pip install -r requirements.txt.
+   ` pip install -r requirements.txt.`
 
 ###     Create the data files to train the neural network
     * Run the training_data_generator.py file found in the main directory of the repository using the command:
