@@ -50,14 +50,18 @@ To better understand the training of the neural networks, here is a brief explan
 
 3.3. Execution of the run_of_the_neural_network_model.py file
 
-    * Run the file in the main directory of the repository using the command: {{{python run_of_the_neural_network_model.py}}}
+    Run the file in the main directory of the repository with the following parameters:
 
-    * Lines 8, 9, and 10 of the file are related to position variables. Uncomment the line corresponding to the data of the device position you want to train (chest, left, right).
+    * scenario: Sc1_acc_T, Sc1_gyr_T, Sc1_acc_F, Sc1_gyr_F, Sc_2_acc_T, Sc_2_gyr_T, Sc_2_acc_F, Sc_2_gyr_F, Sc_3_T, Sc_3_F, Sc_4_T, Sc_4_F
 
-    * Lines 12 to 15 are related to the labels. Uncomment for the labeling approach you want to use (multiple_class_label_1, multiple_class_label_2, binary_class_label_1, and binary_class_label_2).
+    * position: left, chest, right
 
-    * In line 45, in the cenario variable, write the tag of the scenario you want to use, according to the tags listed in the neural_network_scenarios dictionary found in line 30.
+    * label_type: binary_one, binary_two
 
-    * Lines 49 and 50 are related to the type of neural network to be executed. Uncomment the line of the network you want to use (MLP or CNN1D).
+    * neural_network_type: CNN1D, MLP
+
+Use the following example as a reference:
+
+{{{run_of_the_neural_network_model.py --scenario Sc1_acc_T --position left --label_type binary_one --neural_network_type CNN1D}}}
 
 * The file will perform Bayesian optimization in 100 trials and, after obtaining the parameters that return the best result of the MCC metric, will use this configuration to execute 20 training sessions. The results will be saved in the subdirectory with the name of the executed scenario, inserted within a subdirectory with the name of the sensor position, inserted in the subdirectory that gets the name of the neural network type, inserted in the output directory.
