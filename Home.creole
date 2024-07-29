@@ -13,9 +13,8 @@ In the paper "Automatic Fall Detection in Combat Soldiers: A Machine Learning Ba
 
 **2. Create the Data Files to Train the Neural Network**
 
-2.1. Run the training_data_generator.py file found in the main directory of the repository, Run the script by specifying the position of the device for which you want to generate the data (chest, left, or right) using the following command: {{{python training_data_generator.py chest}}}
-
-* The file is configured to generate the training files for the data collected with the smartwatch positioned on the left wrist. To generate the data from the chest device, comment out lines 18 and 20 of training_data_generator.py and uncomment line 19. For the right side, comment out lines 18 and 19 and uncomment line 20.
+2.1. Run the training_data_generator.py file found in the main directory of the repository, Run the script by specifying the position of the device for which you want to generate the data (chest, left, or right), 
+as in the following example for data collected on the chest: {{{python training_data_generator.py chest}}}
 
 * After execution, the files will be saved in the directories inserted within the labels_and_data folder.
 
